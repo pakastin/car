@@ -99,6 +99,22 @@ canvas {
   padding: .5rem;
   font-size: .75rem;
 }
+.pair {
+  max-width: 16rem;
+  padding: .75rem;
+  background: white;
+  border-radius: .25rem;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.pair img {
+  width: min(100%, 50vh, 13rem);
+  padding: .5rem;
+  box-sizing: border-box;
+}
+.pair button {
+  margin-top: .5rem;
+}
 .name {
   position: fixed;
   top: 0;
