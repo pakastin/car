@@ -6,13 +6,17 @@
       return gamepad;
     }
 
-    return {
+    const keys = {
       up: keyActive('up'),
       down: keyActive('down'),
       left: keyActive('left'),
       right: keyActive('right'),
       shoot: keyActive('shoot')
     };
+    if (window.getPhoneControls && !Object.values(keys).some(Boolean)) {
+      return window.getPhoneControls() || keys;
+    }
+    return keys;
   };
 
   const arrowKeys = {

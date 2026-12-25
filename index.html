@@ -29,7 +29,16 @@
       <button class="clearscreen">Clear screen</button>
     </div>
     <div class="name"><div class="name-bg"></div><form><p>Connecting...</p><input autofocus placeholder="Nickname" autocomplete="nickname"><button>Play!</button></form></div>
-    <div class="bottomleft">Use keyboard (up/down/left/right/space), swiping (shoot with second finger) or gamepad to drive the red car with other cars online!</div>
+    <div class="bottomleft">Use keyboard (up/down/left/right/space), swiping (shoot with second finger) or gamepad to drive the red car with other cars online!
+      <button class="phone" hidden>Use phone</button>
+      <div class="pair" hidden>
+        <div class="status" role="status"></div>
+        <img hidden alt="Scan to pair your phone">
+        <button class="connect">Connect</button>
+        <button class="end">Close</button>
+      </div>
+    </div>
+    <script defer src="phone.js"></script>
     <script src="https://car.pakastin.fi/socket.io/socket.io.js"></script>
     <script src="car-controls.js"></script>
     <script src="car.js"></script>
